@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>🎂 Ayan ke liye Mama Ahsan ka Surprise 🎉</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Global FX -->
+  <div id="heartsLayer" class="fx-layer"></div>
+  <div id="sparkleLayer" class="fx-layer"></div>
+  <button id="musicToggle" class="music-toggle" onclick="toggleMusic()">🔊</button>
+  <div id="progressBar"><div id="progressFill"></div></div>
+
+  <!-- SCREEN 1: Welcome -->
+  <section class="screen active" id="screen1">
+    <div class="stars"></div>
+    <div class="content">
+      <div class="mama-badge">👨‍🦱 Mama Ahsan ki taraf se</div>
+      <div class="big-emoji bounce">🎁</div>
+      <h1 class="glow">Ayan, Ek Tohfa Hai!</h1>
+      <p class="subtitle">Tumhare Mama Ahsan ne kuch khaas banaya hai...</p>
+      <button class="btn pulse-btn" onclick="startSurprise()">Tap to Open 🎉</button>
+      <p class="tiny">🔊 Sound on rakho, headphones best hai</p>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: Cake -->
+  <section class="screen" id="screen2">
+    <div class="content">
+      <div class="mama-badge">👨‍🦱 Mama Ahsan</div>
+      <h2 class="glow">Happy Birthday Ayan 🎂</h2>
+      <p class="subtitle">Mere pyare bhanje, candle bujhao aur dua maango</p>
+      <div class="cake-wrap">
+        <div class="cake">
+          <div class="candle" id="candle">
+            <div class="flame" id="flame"></div>
+            <div class="smoke" id="smoke"></div>
+          </div>
+          <div class="cake-top">
+            <span class="cherry"></span><span class="cherry"></span><span class="cherry"></span>
+          </div>
+          <div class="cake-mid"></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+          <div class="cake-name">AYAN</div>
+        </div>
+      </div>
+      <p id="blowHint">🎤 Mic par phoonk maaro ya button dabao</p>
+      <button class="btn" id="blowBtn" onclick="blowCandle()">Blow Candle 💨</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: Gift -->
+  <section class="screen" id="screen3">
+    <div class="content">
+      <div class="mama-badge">👨‍🦱 Mama Ahsan</div>
+      <h2 class="glow">Mama ka Tohfa 🎁</h2>
+      <p class="subtitle">Ayan, ye tohfa sirf tumhare liye hai...</p>
+      <div class="gift" id="gift" onclick="openGift()">
+        <div class="gift-glow"></div>
+        <div class="gift-lid" id="giftLid"><div class="bow">🎀</div></div>
+        <div class="gift-box"></div>
+        <div class="gift-ribbon-v"></div>
+        <div class="gift-ribbon-h"></div>
+        <div class="gift-tag">For Ayan</div>
+      </div>
+      <p id="giftHint">Tohfe par click karo 👆</p>
+    </div>
+  </section>
+
+  <!-- SCREEN 4: Typewriter (renumbered from 5) -->
+  <section class="screen" id="screen5">
+    <div class="content">
+      <div class="photo-frame">
+        <div class="photo-inner">👨‍🦱</div>
+      </div>
+      <h2 class="glow">Mama Ahsan ka Paigham</h2>
+      <p id="typeMsg" class="type-msg"></p>
+      <button class="btn" id="nextBtn" onclick="goToScrapbook()" style="display:none">Aur Aage ✨</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 5: Scrapbook -->
+  <section class="screen" id="screen6">
+    <div class="content">
+      <div class="mama-badge">👨‍🦱 Mama Ahsan</div>
+      <h2 class="glow">Ayan ke liye Duaayein 🤲</h2>
+      <div class="scrapbook" id="scrapbook"></div>
+      <button class="btn" id="scrapNext" onclick="showLoveMeter()">Next ❤️</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 6: Love Meter -->
+  <section class="screen" id="screen7">
+    <div class="content">
+      <h2 class="glow">Mama-Bhanja Love Meter 💖</h2>
+      <p class="subtitle">Kitna pyaar hai Mama aur Ayan me?</p>
+      <div class="meter-wrap">
+        <div class="meter-track">
+          <div class="meter-fill" id="meterFill"></div>
+        </div>
+        <div class="meter-value" id="meterValue">0%</div>
+      </div>
+      <p id="meterMsg" class="meter-msg">Checking...</p>
+      <button class="btn" id="meterBtn" onclick="runLoveMeter()">Check 💘</button>
+      <button class="btn" id="meterNext" onclick="showFireworks()" style="display:none">Aur Aage 🎆</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 7: Fireworks (id screen9) -->
+  <section class="screen" id="screen9">
+    <canvas id="fireworksCanvas"></canvas>
+    <div class="content">
+      <h1 class="big-glow">🎊 Happy Birthday Ayan 🎊</h1>
+      <p class="final-msg">Mama Ahsan ki taraf se — Allah tumhe hamesha khush rakhe, sehat aur lambi umar de! 💖</p>
+      <div class="balloons">
+        <span>🎈</span><span>🎈</span><span>🎈</span><span>🎈</span>
+      </div>
+      <div class="signature">— Mama Ahsan ❤️</div>
+      <button class="btn" onclick="restart()">Dubara Chalao 🔁</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
